@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "full": {
+    "location_ota": "https://github.com/eescalantep/ota/releases/download/2026120601/shiba-2026120601-6bcd00a-pixincreate-v31.0-3-test.zip",
+    "location_csig": "https://github.com/eescalantep/ota/releases/download/2026120601/shiba-2026120601-6bcd00a-pixincreate-v31.0-3-test.zip.csig"
+  }
+}
